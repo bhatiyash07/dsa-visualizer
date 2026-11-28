@@ -11,23 +11,6 @@ Developed as a B.Tech Computer Science and Engineering mini-project / internship
 - **Binary Search Tree (BST) Sandbox:** Interactive node insertion and In-Order, Pre-Order, and Post-Order traversals with active node highlighting and traversal logs.
 - **Playback & Telemetry Controls:** Play, Pause, Step Forward, Reset Step, adjustable animation speed (`ms`), step progress counter, and asymptotic time/space complexity reference.
 
-## Project Structure
-
-```text
-dsa-visualizer/
-├── src/
-│   ├── algorithms/
-│   │   ├── bstEngine.js
-│   │   ├── pathfindingEngine.js
-│   │   └── sortingEngine.js
-│   ├── App.css
-│   ├── App.jsx
-│   └── main.jsx
-├── index.html
-├── package.json
-└── README.md
-
-
 ## Getting Started
 Prerequisites
 Node.js (LTS recommended) and npm
@@ -55,3 +38,22 @@ Open the local URL shown in the terminal (typically http://localhost:5173) in yo
 
 Author
 Bhatiyash07
+
+
+## Project Structure
+
+```text
+dsa-visualizer/
+├── src/
+│   ├── algorithms/
+│   │   ├── bstEngine.js
+│   │   ├── pathfindingEngine.js
+│   │   └── sortingEngine.js
+│   ├── App.css
+│   ├── App.jsx
+│   └── main.jsx
+├── index.html
+├── package.json
+└── README.md
+
+
