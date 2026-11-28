@@ -1,0 +1,171 @@
+.app-shell {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 20px;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #1e293b;
+}
+
+.top-nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding-bottom: 14px;
+  border-bottom: 2px solid #e2e8f0;
+}
+
+.top-nav h1 {
+  margin: 0;
+  font-size: 1.35rem;
+}
+
+.tab-group,
+.controls-bar,
+.module-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+}
+
+button {
+  padding: 8px 14px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  background: #ffffff;
+  color: #0f172a;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+button.active {
+  background: #1d4ed8;
+  color: #ffffff;
+  border-color: #1d4ed8;
+}
+
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.controls-bar {
+  margin: 14px 0;
+  padding: 10px 14px;
+  background: #f8fafc;
+  border-radius: 8px;
+  border: 1px solid #e2e8f0;
+}
+
+.workspace {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 18px;
+}
+
+.panel,
+.telemetry-card {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  padding: 16px;
+}
+
+.bars-stage {
+  margin-top: 20px;
+  min-height: 250px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  gap: 6px;
+  padding: 12px;
+  background: #f1f5f9;
+  border-radius: 6px;
+}
+
+.bar-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-size: 0.75rem;
+}
+
+.bar {
+  width: 24px;
+  background: #3b82f6;
+  border-radius: 4px 4px 0 0;
+  transition: height 0.12s ease, background-color 0.12s ease;
+}
+
+.bar-compare {
+  background: #f59e0b;
+}
+
+.bar-swap {
+  background: #ef4444;
+}
+
+.bar-sorted {
+  background: #10b981;
+}
+
+.grid-stage {
+  margin-top: 16px;
+  display: inline-block;
+  background: #e2e8f0;
+  padding: 6px;
+  border-radius: 6px;
+}
+
+.grid-row {
+  display: flex;
+}
+
+.grid-cell {
+  width: 28px;
+  height: 28px;
+  padding: 0;
+  margin: 1px;
+  border-radius: 3px;
+  border: 1px solid #cbd5e1;
+  background: #ffffff;
+  font-size: 0.72rem;
+}
+
+.cell-start {
+  background: #16a34a;
+  color: #ffffff;
+}
+
+.cell-target {
+  background: #dc2626;
+  color: #ffffff;
+}
+
+.cell-wall {
+  background: #1e293b;
+  border-color: #1e293b;
+}
+
+.cell-visited {
+  background: #93c5fd;
+}
+
+.cell-path {
+  background: #facc15;
+}
+
+.bst-summary {
+  margin-top: 16px;
+  padding: 12px;
+  background: #f8fafc;
+  border-radius: 6px;
+}
+
+@media (max-width: 860px) {
+  .workspace {
+    grid-template-columns: 1fr;
+  }
+}
