@@ -28,7 +28,7 @@ dsa-visualizer/
 └── README.md
 
 
-Getting Started
+## Getting Started
 Prerequisites
 Node.js (LTS recommended) and npm
 
